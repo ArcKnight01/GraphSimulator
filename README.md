@@ -109,6 +109,8 @@ Unity-generated files and caches are omitted from this overview.
 
 ## References
 
+- [Original Discrete Structures AE3 Project Report (PDF)](docs/AE3-Discrete-Structures-Project-Report.pdf), December 13, 2022.
+
 - P. E. Hart, N. J. Nilsson, and B. Raphael, [A Formal Basis for the Heuristic Determination of Minimum Cost Paths](https://ieeexplore.ieee.org/document/4082128), IEEE Transactions on Systems Science and Cybernetics, 1968.
 - [Unity 2020.3 Documentation](https://docs.unity3d.com/2020.3/Documentation/Manual/index.html).
 
