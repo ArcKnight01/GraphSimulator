@@ -41,6 +41,28 @@ Open the sample scene and select **Play** in the Unity Editor.
 
 Graph construction is the completed demonstration. A* path visualization was unfinished at the conclusion of the coursework; see [Notes](#notes).
 
+### Original coursework screenshots
+
+![Graph simulator interface before vertex placement](docs/images/graphsimulator-interface.png)
+
+The graph creation interface in Unity.
+
+![Start, end and ordinary nodes placed in the graph](docs/images/graphsimulator-nodes.png)
+
+Green start, red end, and cyan ordinary vertices.
+
+![Undirected graph with connected vertices](docs/images/graphsimulator-connected-graph.png)
+
+Manually constructed graph with white edges and the selected vertex highlighted in yellow.
+
+![Graph with the experimental PathFind control](docs/images/graphsimulator-pathfind-interface.png)
+
+A smaller constructed graph with the experimental PathFind control. The white lines are graph edges, not a verified shortest path.
+
+![C Sharp prototype cost calculation](docs/images/graphsimulator-cost-prototype.png)
+
+Original experimental distance and cost functions; this is not a verified accumulated-path-cost implementation.
+
 ## Dependencies
 
 - Unity Editor and its C# scripting API.
