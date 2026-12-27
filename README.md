@@ -4,4 +4,4 @@ My AE3 project for Discrete Structures at Northeastern University -- a graph sim
 
 Released January 2023.
 
-code is in the master branch
+The original project code was maintained on the `master` branch and is now included here on `main`.
